@@ -1,9 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PackageId>MikesPawnshopSharedLibrary</PackageId>
+		<Version>1.0.0</Version>
+		<Authors>Mike Riordan</Authors>
+		<Company>Mikes Dev Ops</Company>
+		<Description>Shared library for Mikes Pawnshop ECommerce solution.</Description>
+		<RepositoryUrl>https://github.com/tmiker/MikesPawnshop-Shared</RepositoryUrl>
+	</PropertyGroup>
 
 </Project>
